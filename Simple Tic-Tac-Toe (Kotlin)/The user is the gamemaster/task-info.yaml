@@ -1,0 +1,14 @@
+type: edu
+files:
+  - name: src/tictactoe/Main.kt
+    visible: true
+    learner_created: false
+  - name: test/TicTacToeTest.java
+    visible: true
+    learner_created: false
+feedback_link: https://hyperskill.org/projects/123/stages/655/implement#comment
+status: Solved
+feedback:
+  message: Congratulations!
+  time: "Fri, 15 May 2026 20:57:11 UTC"
+record: -1

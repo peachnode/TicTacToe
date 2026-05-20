@@ -1,0 +1,12 @@
+# Project exclude paths
+/.gradle/
+/build/
+/Simple Tic-Tac-Toe (Kotlin)/task/build/
+/Simple Tic-Tac-Toe (Kotlin)/task/out/
+/Simple Tic-Tac-Toe (Kotlin)/task/out/production/classes/
+/Topics/Getting substrings/Exchange/out/
+/Topics/Getting substrings/Exchange/out/production/classes/
+/Topics/Jumps and returns/Getting letters from the Alphabet/out/
+/Topics/Jumps and returns/Getting letters from the Alphabet/out/production/classes/
+/Topics/Jumps and returns/Placement of ships/build/
+/util/build/
